@@ -1,0 +1,38 @@
+{
+  "name": "pyth-usdy-updater",
+  "version": "0.0.0",
+  "description": "Simple script to update USDY Pyth price on Sui blockchain",
+  "keywords": [
+    "sui",
+    "typescript",
+    "blockchain"
+  ],
+  "author": "fum-is-chum",
+  "homepage": "https://github.com/fum-is-chum/pyth-usdy-updater#readme",
+  "bugs": "https://github.com/fum-is-chum/pyth-usdy-updater/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fum-is-chum/pyth-usdy-updater.git"
+  },
+  "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.15.0"
+  },
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "@mysten/sui": "1.45.2",
+    "@pythnetwork/pyth-sui-js": "2.2.0",
+    "@scallop-io/sui-kit": "1.4.1",
+    "bignumber.js": "9.1.2"
+  },
+  "devDependencies": {
+    "dotenv": "17.4.2",
+    "@types/node": "20.4.2",
+    "@pythnetwork/price-service-client": "1.9.0"
+  }
+}
