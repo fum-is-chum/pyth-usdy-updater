@@ -22,17 +22,21 @@
     "node": ">=18.15.0"
   },
   "scripts": {
-    "start": "tsx index.ts"
+    "start": "ts-node index.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@mysten/sui": "1.45.2",
-    "@pythnetwork/pyth-sui-js": "2.2.0",
-    "@scallop-io/sui-kit": "1.4.1",
+    "@mysten/sui": "2.26.2",
+    "@pythnetwork/pyth-sui-js": "4.0.0",
+    "@scallop-io/sui-kit": "2.2.0",
     "bignumber.js": "9.1.2"
   },
   "devDependencies": {
-    "dotenv": "17.4.2",
+    "@pythnetwork/price-service-client": "1.11.0",
     "@types/node": "20.4.2",
-    "@pythnetwork/price-service-client": "1.9.0"
-  }
+    "dotenv": "17.4.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
 }

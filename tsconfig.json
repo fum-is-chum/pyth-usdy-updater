@@ -6,23 +6,25 @@
 		"downlevelIteration": true,
 		"rootDir": ".",
 		"outDir": "dist",
-		"module": "CommonJS",
-		"moduleResolution": "node",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
 		"strict": true,
 		"sourceMap": true,
-		"declaration": true,
 		"esModuleInterop": true,
 		"resolveJsonModule": true,
 		"isolatedModules": true,
 		"skipLibCheck": true,
-		"preserveSymlinks": true,
 		"forceConsistentCasingInFileNames": true,
-		"allowJs": true,
-		"noEmit": false,
-		"emitDeclarationOnly": true,
-		"incremental": false,
-		"typeRoots": ["./node_modules/@types"],
+		"noEmit": true,
 		"types": ["node"]
+	},
+	"ts-node": {
+		"esm": true,
+		"transpileOnly": true,
+		"compilerOptions": {
+			"module": "ESNext",
+			"moduleResolution": "bundler"
+		}
 	},
 	"include": ["*.ts"],
 	"exclude": ["node_modules", "dist"]
